@@ -1,54 +1,49 @@
-<div align="center">
+<p>
+<a href="https://matangilabs.com"><picture><source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/hero-phone-dark.svg" width="100%"><source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/hero-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/hero-dark.svg"><img src="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/hero-light.svg" width="100%" alt="Matangi Labs: open tools that keep developers posted"></picture></a>
+</p>
 
-<img src="matangi-profile-hero.png" alt="Matangi Labs banner showing an instrument-style radar, traceable AI coworker artifacts, and the line AI coworkers you can run, inspect, and trust." width="100%" />
+Matangi Labs builds small, open source apps. Each one takes public information that is spread over many sites and puts it in one place. You can use the apps without an account, and read the same data from your own code.
 
-[![Website](https://img.shields.io/badge/Website-matangilabs.com-047857?style=for-the-badge)](https://matangilabs.com)
-[![Kortny](https://img.shields.io/badge/Kortny-kortny.dev-047857?style=for-the-badge)](https://kortny.dev)
-[![Kortny GitHub](https://img.shields.io/badge/GitHub-matangilabs%2Fkortny-047857?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matangilabs/kortny)
-[![Stars](https://img.shields.io/github/stars/matangilabs/kortny?style=for-the-badge&color=047857&logo=github&logoColor=white&label=Star%20Kortny)](https://github.com/matangilabs/kortny)
-[![License](https://img.shields.io/github/license/matangilabs/kortny?style=for-the-badge&color=047857)](https://github.com/matangilabs/kortny/blob/main/LICENSE)
+<p>
+<a href="https://app.statuswire.foo"><picture><source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/statuswire-phone-dark.svg" width="100%"><source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/statuswire-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/statuswire-dark.svg"><img src="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/statuswire-light.svg" width="66.6%" align="top" alt="statuswire: every vendor you depend on, on one screen. The wall shows Claude, Cloudflare, GitHub and OpenAI."></picture></a><a href="https://github.com/boffti/statuswire-feeds/blob/main/docs/api.md"><picture><source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/feeds-phone-dark.svg" width="100%"><source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/feeds-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/feeds-dark.svg"><img src="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/feeds-light.svg" width="33.3%" align="top" alt="Many status pages, one feed. GitHub, OpenAI, Claude and more join into current.json: the state of more than 900 services as open data, with no key."></picture></a>
+<a href="https://github.com/boffti/statuswire-feeds/blob/main/docs/mcp.md"><picture><source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/ask-phone-dark.svg" width="100%"><source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/ask-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/ask-dark.svg"><img src="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/ask-light.svg" width="50%" align="top" alt="Ask your AI assistant: is it us, or is OpenAI down? An MCP server gives it the same live status data."></picture></a><a href="https://github.com/boffti/statuswire-action#readme"><picture><source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/ci-phone-dark.svg" width="100%"><source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/ci-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/ci-dark.svg"><img src="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/ci-light.svg" width="50%" align="top" alt="Check vendors in CI: stripe, github, npm. A red build tells you if a service it needs had an incident."></picture></a>
+<a href="https://starwire.foo/?alt=Notion"><picture><source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/alternatives-phone-dark.svg" width="100%"><source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/alternatives-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/alternatives-dark.svg"><img src="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/alternatives-light.svg" width="33.3%" align="top" alt="One paid tool, many open ones. Notion splits into AFFiNE, AppFlowy, SiYuan, Logseq and Outline. Pick a product you pay for and see what can replace it."></picture></a><a href="https://starwire.foo"><picture><source media="(max-width: 1199px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/starwire-phone-dark.svg" width="100%"><source media="(max-width: 1199px)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/starwire-phone-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/starwire-dark.svg"><img src="https://raw.githubusercontent.com/matangilabs/.github/main/profile/images/starwire-light.svg" width="66.6%" align="top" alt="starwire: open source repos worth a look. The list shows the top repo of the day and the ones after it."></picture></a>
+</p>
 
-</div>
+## Use the data
 
----
+Show a live status badge in your README. Change both addresses to your vendor:
 
-We build AI coworkers, not chatbots.
-
-A chatbot answers when spoken to and forgets you the moment the tab closes. A coworker remembers what your team is working on, notices what needs doing, and acts inside the tools you already live in. That gap, judgment and memory and presence, is the whole product.
-
-Matangi is the goddess of speech, music, knowledge, arts and learning. The name points us toward software that listens well, holds context, and responds in language that helps.
-
-<img src="lab-standard.png" alt="The Matangi Labs standard: run, inspect, approve, and trust self-hosted AI coworker systems." width="100%" />
-
-## Kortny
-
-[**Kortny**](https://kortny.dev) is a self-hosted, Slack-native AI coworker. The code is open at [matangilabs/kortny](https://github.com/matangilabs/kortny).
-
-Mention it in a thread and it plans, runs real work across the tools your team already uses, executes code in a sandbox, remembers how your team works, and posts the result back to the thread it came from. Underneath sit the surfaces that make it feel less like a bot and more like a colleague: workspace memory, a knowledge graph, ambient channel observation, approvals, and traceable execution.
-
-It is open source and yours to run. Your data stays in your infrastructure, your approvals gate outward action, and you own the stack.
-
-<img src="kortny-proof.png" alt="Kortny proof surface showing a Slack request becoming traceable work with visible plan, read, run, verify, post steps and approval state." width="100%" />
-
-### How it compares
-
-|  | **Kortny** | Hosted AI coworkers | Generic Slack bots |
-|---|:---:|:---:|:---:|
-| Where your data lives | **Your servers** | Vendor cloud | Vendor cloud |
-| Runs on your infrastructure | ✅ | ❌ | ❌ |
-| Executes real code and ships files | ✅ | sometimes | ❌ |
-| Long-term memory plus knowledge graph | ✅ | varies | ❌ |
-| Full audit log: every step and cost | ✅ | ❌ | partial |
-| Bring-your-own LLM keys, no markup | ✅ | ❌ | ❌ |
-| License | **Apache-2.0** | Proprietary | Proprietary |
-
-### Run it in three commands
-
-```sh
-git clone https://github.com/matangilabs/kortny
-cd kortny
-cp .env.example .env   # add Slack and LLM keys, then:
-docker compose up -d --force-recreate
+```markdown
+[![GitHub status](https://feeds.statuswire.foo/v1/badge/github.svg)](https://www.githubstatus.com)
 ```
 
-**Runtime facts:** Python 3.11+, Docker Compose, Slack-native, Apache-2.0.
+Let Claude Code answer questions about outages:
+
+```bash
+claude mcp add --transport http statuswire https://feeds.statuswire.foo/mcp
+```
+
+Get every repo on starwire, with its stars, language, license and topics:
+
+```bash
+curl -O https://raw.githubusercontent.com/boffti/starwire/main/data/repos.json
+```
+
+## How we build
+
+- **Open source.** You can read the code, run it yourself and change it.
+- **Your data stays with you.** You do not need an account. Your lists stay in your browser, or on your own server if you run the app with accounts.
+- **Show the method.** Each app says where its information comes from and how it was put in order.
+- **Useful outside the app.** If an app collects public data, other programs can read that data too.
+
+## Source
+
+| App | Code | License |
+| --- | --- | --- |
+| [statuswire](https://statuswire.foo) | [Wall](https://github.com/boffti/statuswire), [feed service](https://github.com/boffti/statuswire-feeds), [GitHub Action](https://github.com/boffti/statuswire-action) | MIT |
+| [starwire](https://starwire.foo) | [Site and list](https://github.com/boffti/starwire) | MIT for the site, CC0 for the list |
+
+Earlier work: [Kortny](https://github.com/matangilabs/kortny), an open source AI coworker for Slack that runs on your own servers.
+
+Matangi is the goddess of speech, music, knowledge, arts and learning. The four gold strings are from her veena.
